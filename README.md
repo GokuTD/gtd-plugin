@@ -7,46 +7,64 @@
 Extends [GTD Launcher](https://github.com/GokuTD/gtd-launcher) with everything that connects it to your Emby server: dynamic wallpapers, an ambient 4K HDR screensaver, native Android TV channels populated from your library, live football overlays, and a built-in Oppo UDP-203 / 205 remote. **Ad-free. No telemetry. No account.**
 
 <p align="center">
-  <a href="#"><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-coming_soon-orange.svg"></a>
+  <a href="#become-a-tester"><img alt="Join the beta" src="https://img.shields.io/badge/Google_Play-join_the_beta-brightgreen.svg"></a>
   <a href="https://gokutd.github.io/gtd-policy/"><img alt="Privacy Policy" src="https://img.shields.io/badge/Privacy-Policy-blue.svg"></a>
   <a href="#premium-features"><img alt="Premium" src="https://img.shields.io/badge/Premium-€7_one--time-gold.svg"></a>
-  <a href="https://github.com/GokuTD/gtd-plugin/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/GokuTD/gtd-plugin?include_prereleases&label=APK"></a>
+  <a href="https://groups.google.com/g/gtd-tv-testers"><img alt="Testers group" src="https://img.shields.io/badge/Testers-join_the_group-blue.svg"></a>
 </p>
 
 > Built by **GTD TV Studio**. Requires [GTD Launcher](https://github.com/GokuTD/gtd-launcher).
+
+## Watch it in action
+
+<p align="center">
+  <a href="https://youtu.be/r0WZ99usYA4"><img src="https://img.youtube.com/vi/r0WZ99usYA4/maxresdefault.jpg" alt="Watch the video" width="80%"></a>
+</p>
+
+## Become a tester
+
+GTD is in **closed beta on Google Play**. Testers get every update first and, when the app launches, **Premium for free** as a thank-you. To join:
+
+1. **Join the testers group** with the Google account you use on your TV: [gtd-tv-testers@googlegroups.com](https://groups.google.com/g/gtd-tv-testers) (one click).
+2. **Accept the invitation** on Google Play: [GTD Launcher](https://play.google.com/apps/testing/com.gtd.tv.launcher) · [GTD Plugin for Emby](https://play.google.com/apps/testing/com.gtd.tv.plugin)
+3. **Install from Google Play on your TV** and keep it for at least **14 days** (Google needs that to approve the public launch).
+
+If Play says the app is not available, wait 10 minutes after joining the group and try again.
 
 ## Screenshots
 
 <table>
   <tr>
-    <td><img src="screenshots/01_overview.png" alt="Plugin overview"></td>
-    <td><img src="screenshots/02_editor.png" alt="Theme editor"></td>
-    <td><img src="screenshots/03_wallpaper.png" alt="Animated GL wallpaper"></td>
+    <td><img src="screenshots/plugin_1.png" alt="Your Emby library on the home screen"></td>
+    <td><img src="screenshots/plugin_2.png" alt="Every movie, in detail"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Plugin overview</sub></td>
-    <td align="center"><sub>Live theme editor + preview</sub></td>
-    <td align="center"><sub>Animated GL wallpapers</sub></td>
+    <td align="center"><sub>Your Emby library on the home screen</sub></td>
+    <td align="center"><sub>Every movie, in detail</sub></td>
   </tr>
   <tr>
-    <td><img src="screenshots/04_server.png" alt="Emby connection"></td>
-    <td><img src="screenshots/05_screensaver.png" alt="Screensaver"></td>
-    <td><img src="screenshots/06_football.png" alt="Football"></td>
+    <td><img src="screenshots/plugin_3.png" alt="Animated themes"></td>
+    <td><img src="screenshots/plugin_4.png" alt="A player made for the big screen"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Emby connection + TMDB</sub></td>
-    <td align="center"><sub>4K HDR ambient screensaver</sub></td>
-    <td align="center"><sub>Football overlays</sub></td>
+    <td align="center"><sub>Animated themes</sub></td>
+    <td align="center"><sub>A player made for the big screen</sub></td>
   </tr>
   <tr>
-    <td><img src="screenshots/07_oppo.png" alt="Oppo remote"></td>
-    <td></td>
-    <td></td>
+    <td><img src="screenshots/plugin_5.png" alt="Your player, your rules"></td>
+    <td><img src="screenshots/plugin_6.png" alt="Your movies as a screensaver"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Oppo player remote</sub></td>
-    <td></td>
-    <td></td>
+    <td align="center"><sub>Your player, your rules</sub></td>
+    <td align="center"><sub>Your movies as a screensaver</sub></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/plugin_7.png" alt="One plugin, lots of extras"></td>
+    <td><img src="screenshots/plugin_8.png" alt="Control your Oppo with your remote"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>One plugin, lots of extras</sub></td>
+    <td align="center"><sub>Control your Oppo with your remote</sub></td>
   </tr>
 </table>
 
@@ -102,23 +120,7 @@ The plugin docs live in the [GTD Launcher wiki](https://github.com/GokuTD/gtd-la
 
 ## Install
 
-### Google Play Store
-
-[![Get it on Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=com.gtd.tv.plugin)
-
-> 🟡 Pending Play Store approval. Status will be linked here as soon as the listing goes live.
-
-### Sideload (free APK)
-
-1. Download the latest `GTDPlugin-release.apk` from [Releases](https://github.com/GokuTD/gtd-plugin/releases).
-2. Allow unknown sources on your TV: Settings → Security → Unknown apps.
-3. Install via [Solid Explorer](https://play.google.com/store/apps/details?id=pl.solidexplorer2) / [X-plore](https://play.google.com/store/apps/details?id=com.lonelycatgames.Xplore) / `adb install GTDPlugin-release.apk`.
-
-The sideloaded APK runs in **free mode** until you purchase Premium via Google Play (the in-app purchase reconciles via the Play Billing client and unlocks the full feature set).
-
-### Mobile companion
-
-For easier setup (Emby login, API keys, IP addresses) install **GTD Setup** on your phone — paired by QR code from the launcher's Setup wizard. Free, no IAP — coming soon to Google Play.
+GTD Plugin for Emby is installed **only from Google Play** (closed beta for now — see [Become a tester](#become-a-tester)). It needs [GTD Launcher](https://github.com/GokuTD/gtd-launcher) and your own Emby server.
 
 ---
 
@@ -128,7 +130,7 @@ For easier setup (Emby login, API keys, IP addresses) install **GTD Setup** on y
 - **Email** → gokukinto@gmail.com
 - **Privacy Policy** → https://gokutd.github.io/gtd-policy/
 
-This repository hosts the public-facing README, screenshots, releases and issue tracker. The application source is closed; the repo contains no code.
+This repository hosts the public-facing README, screenshots and issue tracker. The application source is closed; the repo contains no code.
 
 ---
 
